@@ -1,8 +1,8 @@
-# T3 Community add-ons
+# iiConick Community add-ons
 
 [**Open the public gallery**](https://t3-community-gallery.vercel.app) · [Browse GitHub listings](https://github.com/iiConick/t3-community-gallery/issues?q=is%3Aissue%20is%3Aopen)
 
-Share free skills and checklists across independent installations of [iiConick’s T3 Code fork](https://github.com/iiConick/t3code). You can use the public gallery without signing in. This repository hosts the optional GitHub listings.
+Share free skills and checklists across independent installations of [iiConick’s unofficial T3 Code fork](https://github.com/iiConick/t3code). This independent project is unaffiliated with T3 Tools, Inc. You can use the public gallery without signing in. This repository hosts the optional GitHub listings.
 
 ## Install an add-on
 
@@ -14,7 +14,7 @@ The installed copy stays on your device. Installing a skill saves text. **Use in
 
 ## Share with everyone
 
-Use **Share add-on** on the website or in **Dashboard → Community**. Enter a skill or checklist, or select an existing add-on. Check the preview, confirm you have permission to publish it and choose **Publish to gallery**. You can share the resulting link with people on other servers.
+Use **Share add-on** on the website or in **Dashboard → Community**. Enter a skill or checklist, or select an existing add-on. In the app, use **Edit public copy** to remove project details while preserving your private copy. Check the preview, confirm you have permission to publish it and choose **Publish to gallery**. You can share the resulting link with people on other servers.
 
 Only publish text you are happy for anyone to read, copy and adapt. Remove secrets, private paths, customer information, chat excerpts and identifying details. Rotate any exposed credentials.
 
