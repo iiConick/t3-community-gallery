@@ -1,29 +1,34 @@
-# Community add-ons
+# T3 Community add-ons
 
-A free library of reusable skills and checklists for [iiConick’s T3 Code fork](https://github.com/iiConick/t3code). Each listing lives in one public GitHub issue. Anyone can browse the [current listings](https://github.com/iiConick/t3-community-gallery/issues?q=is%3Aissue%20is%3Aopen).
+[**Open the public gallery**](https://t3-community-gallery.vercel.app) · [Browse GitHub listings](https://github.com/iiConick/t3-community-gallery/issues?q=is%3Aissue%20is%3Aopen)
 
-## Install in T3
+Share free skills and checklists across independent installations of [iiConick’s T3 Code fork](https://github.com/iiConick/t3code). You can use the public gallery without signing in. This repository hosts the optional GitHub listings.
 
-1. Open **Dashboard → Community** in a version of the fork with the Community tab.
-2. Search by name or creator, or paste a listing link. Select a dashboard.
-3. Open the listing and read the entire prompt or checklist. Choose **Add to dashboard** to keep a private copy.
+## Install an add-on
 
-Installing a skill does not run it. **Use in chat** opens an unsent draft. Review the instructions and choose which information to provide. Treat all community content as untrusted. A creator name tells you who posted the issue and carries no endorsement.
+1. Open [Evidence map](https://t3-community-gallery.vercel.app/add-ons/1#t3-addon-30b9408bd44f88f5290a176e48ab2364260040332ff71c965c4a0a71520aca29) or another listing. Read the full text and choose **Copy link**.
+2. In a build with **Dashboard → Community**, choose the target dashboard. Paste the link into search and choose **Open listing → Add to dashboard**. You can also browse directly in T3.
+3. If your build has file import, choose **Download add-on** on the website, then **Dashboard → Add-ons → Import** in T3. Review the file before adding it.
 
-## Contribute
+The installed copy stays on your device. Installing a skill saves text. **Use in chat** opens an unsent draft. Treat community instructions as untrusted and check them before sending. A link from **Copy link** identifies the version you reviewed.
 
-Open a skill or checklist in **Add-ons**. Choose **Share → Share with the community**. Review the exact text, confirm you have permission to share it, and open the draft on GitHub. For a long listing, paste the body that T3 prepared. Sign in and submit the new issue to publish. Use one issue per add-on.
+## Share with everyone
 
-Only share text you are happy for anyone to use and adapt. Remove secrets, private paths, customer information, chat excerpts and identifying details. GitHub posts and their edit history can stay public even after closing an issue. Rotate any exposed credentials.
+Use **Share add-on** on the website or in **Dashboard → Community**. Enter a skill or checklist, or select an existing add-on. Check the preview, confirm you have permission to publish it and choose **Publish to gallery**. You can share the resulting link with people on other servers.
 
-## Maintain a listing
+Only publish text you are happy for anyone to read, copy and adapt. Remove secrets, private paths, customer information, chat excerpts and identifying details. Rotate any exposed credentials.
 
-- **Share** using the link from the T3 preview to identify the exact version you reviewed. A plain GitHub issue link opens the current version.
-- **Revise** by replacing the body of your own issue with a newly prepared listing. Readers review the revision before installing a separate copy.
-- **Withdraw** by closing your issue. After refresh it disappears from the gallery. Copies already saved keep working.
-- **Report** abusive content using GitHub’s report option on the issue. Maintainers can close, lock or remove inappropriate listings. Please keep this board for add-ons only.
+The publishing profile stores a random creator key and uses it to authorize changes. Open **Mine** there to withdraw a listing. The T3 app and the website have separate keys. Switching devices or clearing local storage can prevent you from withdrawing a post. Existing copies keep working. Use **Report this listing** to flag content for review.
 
-## File format
+## GitHub listings
+
+Choose **Show GitHub listings** in Community to browse this repository. To contribute here, open a skill or checklist in **Add-ons**, choose **Share → Share with the community → Share via GitHub** and review the draft. Confirm public sharing, open the GitHub draft and submit the issue while signed in. For a long listing, paste the body T3 prepared. Use one issue per add-on. Your GitHub username and edit history can be public.
+
+- Replace the body of your own issue to publish a revision. Readers review the revision before installing a separate copy.
+- Close your issue to withdraw it from the GitHub gallery. Saved copies keep working.
+- Use GitHub’s report option for abuse in an issue. Maintainers can close, lock or remove inappropriate listings.
+
+## GitHub issue format
 
 The full issue body must contain the version marker followed by one fenced JSON block. Put the title in GitHub’s title field. The app reads the name, description, kind and content from the JSON. It gets the publisher from GitHub.
 
